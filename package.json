@@ -16,7 +16,7 @@
     "Live Content API (LCAPI)",
     "Real-time"
   ],
-  "homepage": "https://github.com/kmettom/Canvas3SanityTemplate",
+  "homepage": "https://github.com/tomaskmet/Canvas3SanityTemplate",
   "workspaces": [
     "ui",
     "cms"
